@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Flash: Speedforce Paradox</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        
+        <div class="game-board">
+            
+            <div class="hud">
+                <div class="score-box">
+                    RAIOS: <span id="score-value">0</span>
+                </div>
+                <div class="ability-box">
+                    SPEEDFORCE: <span id="ability-status">PRONTO</span>
+                </div>
+            </div>
+
+            <img src="flash.gif" class="flash-hero" id="player" alt="The Flash">
+            
+            <img src="bola.gif" class="game-item" id="game-element" alt="Elemento do Jogo">
+            
+        </div>
+
+        <div class="mobile-controls">
+            <button class="btn-control" id="btn-jump">PULAR</button>
+            <button class="btn-control btn-special" id="btn-invincible">SUPER VELOCIDADE</button>
+        </div>
+        
+    </div>
+
+    <div class="game-over">
+        <div class="game-over-box">
+            <h1>LINHA DO TEMPO ROMPIDA</h1>
+            <p>Você coletou <span id="final-score">0</span> raios antes de ser atingido pela explosão.</p>
+            <button class="restart-button">REPARAR CRONOLOGIA</button>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
